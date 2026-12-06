@@ -1,4 +1,4 @@
-package sc_dataacc;
+package sc_dao;
 
 import sc_model.Salle;
 
@@ -6,7 +6,7 @@ import java.sql.*;
 import java.util.ArrayList;
 import java.util.List;
 
-public class SalleDA {
+public class SalleDAO {
 
     @FunctionalInterface
     private interface SqlWork<T> {

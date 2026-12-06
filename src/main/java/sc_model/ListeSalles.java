@@ -6,7 +6,7 @@ import java.util.List;
 
 @XmlRootElement(name = "salles")
 @XmlAccessorType(XmlAccessType.FIELD)
-public class SalleAAA {
+public class ListeSalles {
 
     @XmlElement(name = "salle")
     private List<Salle> salles = new ArrayList<>();
